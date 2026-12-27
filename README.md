@@ -8,6 +8,7 @@ To start the application locally:
 npm install
 npm run dev
 ```
+https://navirazplanner.netlify.app
 
 To run a production build:
 ```bash
